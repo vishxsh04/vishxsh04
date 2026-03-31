@@ -1,16 +1,45 @@
-## Hi there 👋
+# Hi, I'm Vishesh 👋
 
-<!--
-**vishxsh04/vishxsh04** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 📊 Data Analyst | Python | SQL
 
-Here are some ideas to get you started:
+I work on real-world datasets to uncover insights, build analytical pipelines, and translate data into meaningful business decisions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🔧 Skills
+
+* **Python** (Pandas, NumPy, Matplotlib)
+* **SQL** (Data Analysis, Data Modeling)
+* Exploratory Data Analysis (EDA)
+* Data Visualization
+
+---
+
+### 📁 Projects
+
+#### 📊 YouTube Trending Analysis (India vs US)
+
+* Analyzed trending video patterns across two major markets
+* Engineered features like *engagement rate* and *views per day*
+* Identified content category trends and channel-level dominance
+
+#### 🛒 Olist eCommerce Analytics
+
+* Built a layered data model (**Bronze → Silver → Gold**) using SQL
+* Performed marketplace analysis on orders, revenue, and customer behavior
+* Generated key business metrics like **Total Revenue, AOV, and Order Trends**
+
+---
+
+### 📈 Currently Learning
+
+* Advanced SQL
+* Power BI
+* Data storytelling
+* Machine Learning
+
+---
+
+### 📫 Connect
+
+* LinkedIn: https://www.linkedin.com/in/vishesh-bhatia04/
